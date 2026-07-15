@@ -1,0 +1,2 @@
+# Dharma-Compass-Navigate-Life-with-the-Wisdom-of-the-Mahabharata.
+Dharma Compass is a Streamlit-based decision support web application that provides guidance inspired by the timeless teachings of the Mahabharata. Users describe their real-life situations, and the application matches them with relevant characters, lessons, and ethical advice to encourage thoughtful and value-based decision-making.
