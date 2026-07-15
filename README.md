@@ -16,13 +16,6 @@ Dharma Compass is a Streamlit-based web application that helps users make though
 - 🚀 Fast and lightweight application.
 
 ---
-
-## 📷 Preview
-
-<img width="900" alt="App Screenshot" src="https://via.placeholder.com/900x450?text=Dharma+Compass+Preview">
-
-*(Replace this image with your project screenshot.)*
-
 ---
 
 ## 🛠️ Tech Stack
